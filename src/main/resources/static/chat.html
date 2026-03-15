@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Chat - Chat App</title>
+	<style>
+		body { font-family: Arial, sans-serif; max-width: 720px; margin: 30px auto; padding: 0 16px; }
+		.topbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 16px; }
+		.composer { display: flex; gap: 8px; margin-bottom: 8px; }
+		.composer input { flex: 1; padding: 10px; }
+		.composer button, .topbar button { padding: 10px 14px; cursor: pointer; }
+		#updates { border: 1px solid #ddd; border-radius: 6px; padding: 12px; min-height: 200px; }
+		#updates p { margin: 8px 0; }
+		#chatResult { min-height: 20px; margin-bottom: 10px; }
+	</style>
+</head>
+<body>
+	<div class="topbar">
+		<h1>Chat Room</h1>
+		<button type="button" onclick="logout()">Logout</button>
+	</div>
+
+	<p id="currentUser"></p>
+
+	<label for="message">Message</label>
+	<div class="composer">
+		<input id="message" type="text" placeholder="Write a message..." />
+		<button type="button" onclick="postUpdate()">Post</button>
+		<button type="button" onclick="loadUpdates()">Refresh</button>
+	</div>
+
+	<p id="chatResult"></p>
+	<div id="updates"></div>
+
+	<script src="app.js"></script>
+</body>
+</html>
+
